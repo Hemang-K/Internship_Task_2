@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Hemang K — Full-Stack Developer Portfolio. MERN Stack Developer specializing in backend architecture and scalable applications." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <title>HK — Portfolio</title>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="#" class="navbar-logo">HK</a>
+            <div class="navbar-links">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="#contact" class="nav-btn">Hire Me</a>
+            </div>
+            <button class="navbar-toggle" id="mobileMenuBtn" aria-label="Toggle menu">
+                <span class="hamburger">☰</span>
+            </button>
+            <div class="navbar-mobile" id="mobileMenu">
+                <a href="#about" class="nav-link-mobile">About</a>
+                <a href="#skills" class="nav-link-mobile">Skills</a>
+                <a href="#projects" class="nav-link-mobile">Projects</a>
+                <a href="#experience" class="nav-link-mobile">Experience</a>
+                <a href="#contact" class="nav-link-mobile">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background"></div>
+        <div class="hero-blob hero-blob-1"></div>
+        <div class="hero-blob hero-blob-2"></div>
+        
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="hero-badge-dot"></span>
+                    Open to Opportunities
+                </div>
+                
+                <h1 class="hero-title">
+                    I build <span class="gradient-text">scalable</span> backends & full‑stack apps
+                </h1>
+                
+                <p class="hero-subtitle">Hemang Kalavadia</p>
+                
+                <p class="hero-description">
+                    MERN stack developer specializing in backend architecture, RESTful API design, and building production-ready web applications that solve real business problems.
+                </p>
+                
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+                </div>
+                
+                <div class="hero-socials">
+                    <a href="https://github.com/Hemang-K" target="_blank" rel="noreferrer" class="social-link" aria-label="GitHub">
+                        <svg class="social-icon" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.387.6.113.82-.258.82-.577 0-.285-.015-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.73.083-.73 1.205.085 1.84 1.237 1.84 1.237 1.07 1.834 2.806 1.304 3.492.997.108-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12" />
+                        </svg>
+                    </a>
+                    <a href="https://linkedin.com" target="_blank" rel="noreferrer" class="social-link" aria-label="LinkedIn">
+                        <svg class="social-icon" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                        </svg>
+                    </a>
+                    <a href="https://twitter.com" target="_blank" rel="noreferrer" class="social-link" aria-label="Twitter">
+                        <svg class="social-icon" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-code-block">
+                <div class="code-header">
+                    <span class="code-dot code-dot-red"></span>
+                    <span class="code-dot code-dot-yellow"></span>
+                    <span class="code-dot code-dot-green"></span>
+                </div>
+                <pre class="code-content"><code><span class="code-const">const</span> <span class="code-var">developer</span> <span class="code-op">=</span> {
+  <span class="code-key">name</span>: <span class="code-string">"Hemang"</span>,
+  <span class="code-key">stack</span>: <span class="code-string">"MERN"</span>,
+  <span class="code-key">focus</span>: <span class="code-string">"Backend"</span>,
+  <span class="code-key">tools</span>: [
+    <span class="code-string">"Node.js"</span>,
+    <span class="code-string">"Express"</span>,
+    <span class="code-string">"React"</span>,
+    <span class="code-string">"MongoDB"</span>
+  ],
+  <span class="code-key">builds</span>: <span class="code-string">"Scalable APIs"</span>
+};</code></pre>
+                <div class="code-badge">&lt;/&gt;</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-container">
+            <div class="about-content">
+                <span class="section-label">About Me</span>
+                <h2 class="section-title">
+                    Backend-first developer with a <span class="gradient-text">full-stack</span> mindset
+                </h2>
+                
+                <p class="about-text">
+                    I'm a Full Stack Developer deeply invested in the MERN ecosystem. While I can build polished frontends with React, my true strength lies in what happens behind the scenes — designing clean REST APIs, architecting scalable database schemas, and building authentication systems that actually hold up.
+                </p>
+                
+                <p class="about-text">
+                    I approach every project with a problem-solving mindset sharpened by strong DSA fundamentals. From building complete HRMS platforms to winning hackathons with booking systems, I focus on writing code that's maintainable, performant, and production-ready.
+                </p>
+                
+                <p class="about-text">
+                    Currently based in Amreli, Gujarat — actively looking for opportunities where I can contribute to meaningful products and grow as an engineer.
+                </p>
+                
+                <a href="#contact" class="about-link">
+                    Let's work together <span class="arrow">→</span>
+                </a>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">3+</div>
+                    <div class="stat-label">Real-World Projects</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">MERN</div>
+                    <div class="stat-label">Core Stack</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">10+</div>
+                    <div class="stat-label">REST APIs Built</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">DSA</div>
+                    <div class="stat-label">Problem Solver</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="skills-container">
+            <div class="skills-header">
+                <span class="section-label">Skills</span>
+                <h2 class="section-title">
+                    My <span class="gradient-text">tech stack</span>
+                </h2>
+                <p class="section-description">
+                    Tools and technologies I use to ship reliable, scalable software.
+                </p>
+            </div>
+
+            <div class="skills-categories">
+                <!-- Languages -->
+                <div class="skill-category">
+                    <h3 class="skill-category-title">
+                        <span class="skill-line"></span> Languages
+                    </h3>
+                    <div class="skill-grid">
+                        <div class="skill-card">
+                            <span class="skill-icon">⚙️</span>
+                            <span class="skill-name">C / C++</span>
+                        </div>
+                        <div class="skill-card">
+                            <span class="skill-icon">☕</span>
+                            <span class="skill-name">Java</span>
+                        </div>
+                        <div class="skill-card">
+                            <span class="skill-icon">🐍</span>
+                            <span class="skill-name">Python</span>
+                        </div>
+                        <div class="skill-card">
+                            <span class="skill-icon">🟨</span>
+                            <span class="skill-name">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Frontend -->
+                <div class="skill-category">
+                    <h3 class="skill-category-title">
+                        <span class="skill-line"></span> Frontend
+                    </h3>
+                    <div class="skill-grid">
+                        <div class="skill-card">
+                            <span class="skill-icon">⚛️</span>
+                            <span class="skill-name">React.js</span>
+                        </div>
+                        <div class="skill-card">
+                            <span class="skill-icon">🌐</span>
+                            <span class="skill-name">HTML5</span>
+                        </div>
+                        <div class="skill-card">
+                            <span class="skill-icon">🎨</span>
+                            <span class="skill-name">CSS3</span>
+                        </div>
+                        <div class="skill-card">
+                            <span class="skill-icon">💨</span>
+                            <span class="skill-name">Tailwind CSS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Backend -->
+                <div class="skill-category">
+                    <h3 class="skill-category-title">
+                        <span class="skill-line"></span> Backend
+                    </h3>
+                    <div class="skill-grid">
+                        <div class="skill-card">
+                            <span class="skill-icon">🟩</span>
+                            <span class="skill-name">Node.js</span>
+                        </div>
+                        <div class="skill-card">
+                            <span class="skill-icon">🚀</span>
+                            <span class="skill-name">Express.js</span>
+                        </div>
+                        <div class="skill-card">
+                            <span class="skill-icon">🔗</span>
+                            <span class="skill-name">REST APIs</span>
+                        </div>
+                        <div class="skill-card">
+                            <span class="skill-icon">🔐</span>
+                            <span class="skill-name">Authentication</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Database & Core -->
+                <div class="skill-category">
+                    <h3 class="skill-category-title">
+                        <span class="skill-line"></span> Database & Core
+                    </h3>
+                    <div class="skill-grid">
+                        <div class="skill-card">
+                            <span class="skill-icon">🍃</span>
+                            <span class="skill-name">MongoDB</span>
+                        </div>
+                        <div class="skill-card">
+                            <span class="skill-icon">🗄️</span>
+                            <span class="skill-name">MySQL</span>
+                        </div>
+                        <div class="skill-card">
+                            <span class="skill-icon">🧠</span>
+                            <span class="skill-name">DSA</span>
+                        </div>
+                        <div class="skill-card">
+                            <span class="skill-icon">📐</span>
+                            <span class="skill-name">API Design</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="projects-container">
+            <div class="projects-header">
+                <span class="section-label">Projects</span>
+                <h2 class="section-title">
+                    Built to <span class="gradient-text">solve problems</span>
+                </h2>
+                <p class="section-description">
+                    Real-world MERN applications — not tutorials, not clones.
+                </p>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1: WorkZen -->
+                <article class="project-card">
+                    <div class="project-header">
+                        <div class="project-icon">&lt;/&gt;</div>
+                        <span class="project-badge">Featured</span>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">WorkZen — Smart HR Management System</h3>
+                        <p class="project-description">
+                            End-to-end HRMS platform built on the MERN stack, streamlining workforce operations for growing teams.
+                        </p>
+                        <ul class="project-bullets">
+                            <li><span class="bullet">▸</span> Architected a full-stack MERN application with modular REST APIs powering attendance tracking, leave management, payroll processing, and automated payslip generation.</li>
+                            <li><span class="bullet">▸</span> Engineered role-based dashboards for Admin, HR, and Employees — each with scoped access, analytics widgets, and real-time status views.</li>
+                            <li><span class="bullet">▸</span> Designed scalable MongoDB schemas handling complex relational data across departments, payroll cycles, and leave balances.</li>
+                            <li><span class="bullet">▸</span> Implemented secure JWT authentication with refresh tokens and middleware-level role guards ensuring zero unauthorized access.</li>
+                        </ul>
+                        <div class="tech-tags">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">Express</span>
+                            <span class="tech-tag">MongoDB</span>
+                            <span class="tech-tag">JWT</span>
+                            <span class="tech-tag">REST API</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link project-link-primary">Live Demo</a>
+                            <a href="#" class="project-link project-link-secondary">Source</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2: QueryCraft -->
+                <article class="project-card">
+                    <div class="project-header">
+                        <div class="project-icon">&lt;/&gt;</div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">QueryCraft — Online Doubt Solving Platform</h3>
+                        <p class="project-description">
+                            Real-time Q&A platform connecting students and mentors with structured doubt resolution and smart filtering.
+                        </p>
+                        <ul class="project-bullets">
+                            <li><span class="bullet">▸</span> Built a full-stack doubt-solving application with authentication, role-based login (Student / Mentor / Admin), and protected routes.</li>
+                            <li><span class="bullet">▸</span> Designed RESTful APIs for question posting, threaded answers, upvoting, and category-based filtering with pagination.</li>
+                            <li><span class="bullet">▸</span> Implemented a mentor dashboard with notification alerts, response tracking, and performance analytics.</li>
+                            <li><span class="bullet">▸</span> Added search and tag-based discovery enabling students to find relevant solutions 3× faster.</li>
+                        </ul>
+                        <div class="tech-tags">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">Express</span>
+                            <span class="tech-tag">MongoDB</span>
+                            <span class="tech-tag">JWT</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link project-link-primary">Live Demo</a>
+                            <a href="#" class="project-link project-link-secondary">Source</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 3: QuickCourt -->
+                <article class="project-card">
+                    <div class="project-header">
+                        <div class="project-icon">&lt;/&gt;</div>
+                        <span class="project-badge">Hackathon Winner</span>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">QuickCourt — Sports Booking Platform</h3>
+                        <p class="project-description">
+                            Award-winning sports facility booking system built during a competitive hackathon — designed for real-world venue management.
+                        </p>
+                        <ul class="project-bullets">
+                            <li><span class="bullet">▸</span> Developed a complete MERN stack booking platform with real-time slot availability, facility management, and payment simulation.</li>
+                            <li><span class="bullet">▸</span> Implemented role-based dashboards for Players, Venue Owners, and Admins with granular access control and booking analytics.</li>
+                            <li><span class="bullet">▸</span> Built automated conflict detection preventing double-bookings and integrated revenue tracking for venue owners.</li>
+                            <li><span class="bullet">▸</span> Enhanced the UI with Framer Motion animations, interactive calendars, and mobile-first responsive design.</li>
+                        </ul>
+                        <div class="tech-tags">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">MongoDB</span>
+                            <span class="tech-tag">Express</span>
+                            <span class="tech-tag">Framer Motion</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link project-link-primary">Live Demo</a>
+                            <a href="#" class="project-link project-link-secondary">Source</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="experience-container">
+            <div class="experience-header">
+                <span class="section-label">Experience</span>
+                <h2 class="section-title">
+                    Professional <span class="gradient-text">experience</span>
+                </h2>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-line"></div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <article class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3 class="timeline-title">Web Development Intern</h3>
+                                <p class="timeline-company">Appifly Infotech</p>
+                            </div>
+                            <span class="timeline-period">2024</span>
+                        </div>
+                        <p class="timeline-description">
+                            Spearheaded the development of Social Tea — a QR-based ordering and real-time order tracking system for a chain of tea outlets. Built end-to-end from customer-facing order flow to admin and manager dashboards.
+                        </p>
+                        <ul class="timeline-bullets">
+                            <li><span class="bullet">▸</span> Engineered a QR-code-powered ordering system eliminating manual order entry, reducing average order time by 40%.</li>
+                            <li><span class="bullet">▸</span> Developed a real-time order tracking pipeline with live status updates for customers, staff, and managers.</li>
+                            <li><span class="bullet">▸</span> Built admin and manager dashboards with sales analytics, menu management, and multi-outlet operational controls.</li>
+                            <li><span class="bullet">▸</span> Improved overall ordering efficiency and customer experience across multiple outlet locations.</li>
+                        </ul>
+                        <div class="tech-tags">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">Express</span>
+                            <span class="tech-tag">MongoDB</span>
+                            <span class="tech-tag">REST API</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <!-- Certifications -->
+            <div class="certifications">
+                <h3 class="certifications-title">
+                    <span class="cert-line"></span> Certifications
+                </h3>
+                <div class="certifications-grid">
+                    <div class="cert-card">
+                        <span class="cert-icon">🏛️</span>
+                        <h4 class="cert-name">Data Structures & Algorithms using Java</h4>
+                        <p class="cert-issuer">NPTEL (IIT Certification)</p>
+                    </div>
+                    <div class="cert-card">
+                        <span class="cert-icon">☕</span>
+                        <h4 class="cert-name">Java 11 Essentials</h4>
+                        <p class="cert-issuer">Infosys Springboard</p>
+                    </div>
+                    <div class="cert-card">
+                        <span class="cert-icon">📜</span>
+                        <h4 class="cert-name">C Programming Fundamentals</h4>
+                        <p class="cert-issuer">Coursera</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="contact-container">
+            <div class="contact-info">
+                <span class="section-label">Contact</span>
+                <h2 class="section-title">
+                    Let's build something <span class="gradient-text">together</span>
+                </h2>
+                <p class="contact-description">
+                    Open to internships and full-time opportunities in Full Stack and Backend Development. If you're building something meaningful and need a developer who ships clean, scalable code — let's talk.
+                </p>
+
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <div class="contact-icon">✉</div>
+                        <div>
+                            <div class="contact-label">Email</div>
+                            <a href="mailto:hemangkalavadia@gmail.com" class="contact-value">hemangkalavadia@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <div class="contact-label">Location</div>
+                            <span class="contact-value">Amreli, Gujarat, India</span>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">🎯</div>
+                        <div>
+                            <div class="contact-label">Looking For</div>
+                            <span class="contact-value">Full Stack / Backend Developer Roles</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <form class="contact-form" id="contactForm">
+                <div class="form-row">
+                    <input type="text" placeholder="Name" class="form-input" required />
+                    <input type="email" placeholder="Email" class="form-input" required />
+                </div>
+                <input type="text" placeholder="Subject" class="form-input" required />
+                <textarea placeholder="Your message..." rows="5" class="form-textarea" required></textarea>
+                <button type="submit" class="form-submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <span class="footer-text">© 2026 Hemang Kalavadia. Built with HTML5 & CSS3.</span>
+            <div class="footer-links">
+                <a href="https://github.com/Hemang-K" target="_blank" rel="noreferrer" class="footer-link">GitHub</a>
+                <a href="https://linkedin.com" target="_blank" rel="noreferrer" class="footer-link">LinkedIn</a>
+                <a href="https://twitter.com" target="_blank" rel="noreferrer" class="footer-link">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
